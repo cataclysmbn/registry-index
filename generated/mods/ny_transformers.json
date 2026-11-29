@@ -8,7 +8,7 @@
   ],
   "license": "CC-BY-SA-3.0",
   "homepage": "https://github.com/NobleJake/ProjectPackRat/tree/main/transformers_beta2.2",
-  "version": "2026.11.23-64857d8",
+  "version": "2026.11.29-ca63832",
   "previous_releases": [
     {
       "version": "2.2.0",
@@ -28,6 +28,16 @@
         "extract_path": "ProjectPackRat-main/transformers_beta2.2"
       },
       "released_at": "2026-11-21T02:49:31.683Z"
+    },
+    {
+      "version": "2026.11.23-64857d8",
+      "source": {
+        "type": "github_archive",
+        "url": "https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip",
+        "commit_sha": "64857d85a01a0164a40430848ddd7f787cebc3d5",
+        "extract_path": "ProjectPackRat-main/transformers_beta2.2"
+      },
+      "released_at": "2026-11-23T05:15:17.504Z"
     }
   ],
   "dependencies": {
@@ -37,7 +47,7 @@
   "source": {
     "type": "github_archive",
     "url": "https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip",
-    "commit_sha": "64857d85a01a0164a40430848ddd7f787cebc3d5",
+    "commit_sha": "ca63832cbfd6842519a4ec940a896eccd54b6dba",
     "extract_path": "ProjectPackRat-main/transformers_beta2.2"
   },
   "categories": [
@@ -51,5 +61,5 @@
     "branch": "main"
   },
   "parent": "jake_s_squirrel_mod",
-  "last_updated": "2026-11-23T05:15:17.504Z"
+  "last_updated": "2026-11-29T04:59:56.737Z"
 }
