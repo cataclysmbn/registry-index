@@ -998,8 +998,8 @@ trailers. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Transformers](https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip)
-| Nyaa | 2026.11.29-ca63832 | Allows Project: Pack Rat mechs to transform
-between rideable and autonomous modes. | |
+| Nyaa | 2026.12.4-6bc917c | Allows Project: Pack Rat mechs to transform between
+rideable and autonomous modes. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [UnderrailMetro Mod](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)
@@ -1397,4 +1397,4 @@ more. Machine translated from Japanese. | |
 ![Icon](https://raw.githubusercontent.com/NobleJake/ProjectPackRat/8682733b32eda1b463e9ea58245aaae68cd1a733/ProjectSquirrel/icon.png)
 |
 [프로젝트: 다람쥐](https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip)
-| NakedJake | 2026.11.29-ca63832 | 하이테크 모드. |
+| NakedJake | 2026.12.4-6bc917c | 하이테크 모드. |
