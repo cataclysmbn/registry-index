@@ -28,7 +28,7 @@ author:
 license: ALL-RIGHTS-RESERVED
 homepage: >-
   https://github.com/Noctifer-de-Mortem/nocts_cata_mod/tree/master/nocts_cata_mod_BN
-version: 2026.12.3-8457e23
+version: 2026.12.6-05ac47f
 previous_releases:
   - version: 0.0.0
     source:
@@ -422,13 +422,21 @@ previous_releases:
       commit_sha: 46982a63da25b064c8d0fdee9b68c23dccc1f671
       extract_path: nocts_cata_mod_BN
     released_at: "2026-11-10T05:42:33.495Z"
+  - version: 2026.12.3-8457e23
+    source:
+      type: github_archive
+      url: >-
+        https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip
+      commit_sha: 8457e231057e14b99769336ba04689914800bd81
+      extract_path: nocts_cata_mod_BN
+    released_at: "2026-12-03T23:13:17.506Z"
 dependencies:
   bn: ">=0.9.1"
 source:
   type: github_archive
   url: >-
     https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip
-  commit_sha: 8457e231057e14b99769336ba04689914800bd81
+  commit_sha: 05ac47ffad2cdb39f05950bd10386a7eaeb23538
   extract_path: nocts_cata_mod_BN
 categories:
   - content
@@ -438,4 +446,4 @@ uses_lua: false
 autoupdate:
   type: commit
   branch: master
-last_updated: "2026-12-03T23:13:17.506Z"
+last_updated: "2026-12-06T05:17:51.071Z"
