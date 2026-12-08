@@ -79,7 +79,7 @@ jobs:
     needs: prepare
     if: needs.prepare.outputs.current == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     outputs:
       id: ${{ steps.extract.outputs.id }}
       valid: ${{ steps.check.outputs.valid }}
@@ -87,8 +87,12 @@ jobs:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }
 
-      - uses: denoland/setup-deno@v2
-        with: { deno-version: v2.x, cache: true }
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Build the validator
+        run: cargo build --release --locked
 
       - name: Extract manifest from issue
         id: extract
@@ -97,8 +101,7 @@ jobs:
           OUT: ${{ runner.temp }}/out
         run: |
           mkdir -p "$OUT"
-          if id=$(deno run --quiet --allow-env=ISSUE_BODY --allow-write=manifests scripts/issue-manifest.ts 2> "$OUT/report.md"); then
-            deno fmt "manifests/$id.yaml"
+          if id=$(target/release/issue-manifest 2> "$OUT/report.md"); then
             cp "manifests/$id.yaml" "$OUT/manifest.yaml"
             echo "id=$id" >> "$GITHUB_OUTPUT"
           fi
@@ -111,8 +114,7 @@ jobs:
           REPORT_FILE: ${{ runner.temp }}/out/report.md
         run: |
           printf 'M\0manifests/%s.yaml\0' "$ID" > "$RUNNER_TEMP/changes.z"
-          network_hosts=$(deno run scripts/validate-manifests.ts --network-hosts)
-          if deno run --allow-read=manifests,scripts,"$RUNNER_TEMP" --allow-write="$REPORT_FILE" --allow-net="$network_hosts" scripts/validate-manifests.ts check-urls --changes-file "$RUNNER_TEMP/changes.z" --report "$REPORT_FILE"; then
+          if target/release/validate-manifests check-urls --changes-file "$RUNNER_TEMP/changes.z" --report "$REPORT_FILE"; then
             echo "valid=true" >> "$GITHUB_OUTPUT"
           fi
 

@@ -5,9 +5,10 @@ on:
     paths:
       - "manifests/**"
       - "generated/mod_manifest.schema.json"
-      - "scripts/**"
-      - "deno.json"
-      - "deno.lock"
+      - "src/**"
+      - "tests/**"
+      - "Cargo.toml"
+      - "Cargo.lock"
       - ".github/workflows/validate-pr-manifests.yml"
       - ".github/workflows/comment-manifest-validation.yml"
       - ".github/workflows/issue-manifest-pr.yml"
@@ -19,17 +20,26 @@ jobs:
   validate-pr-manifests:
     name: Validate changed manifests
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
           persist-credentials: false
 
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+
+      - uses: Swatinem/rust-cache@v2
+
       - uses: denoland/setup-deno@v2
         with:
           deno-version: v2.x
-          cache: true
+
+      - name: Build the validator
+        continue-on-error: true
+        run: cargo build --release --locked
 
       - name: Collect changed manifests
         env:
@@ -57,8 +67,7 @@ jobs:
           REPORT_FILE: ${{ runner.temp }}/manifest-validation.md
         run: |
           set +e
-          network_hosts=$(deno run scripts/validate-manifests.ts --network-hosts)
-          deno run --allow-read=manifests,scripts,"$RUNNER_TEMP" --allow-write="$REPORT_FILE" --allow-net="$network_hosts" scripts/validate-manifests.ts check-urls --changes-file "$CHANGES_FILE" --report "$REPORT_FILE"
+          target/release/validate-manifests check-urls --changes-file "$CHANGES_FILE" --report "$REPORT_FILE"
           code=$?
           echo "exit_code=$code" >> "$GITHUB_OUTPUT"
           exit 0
@@ -75,13 +84,13 @@ jobs:
             printf 'Changed-file validation did not produce a report; see the workflow log.' > "$REPORT_FILE"
             failed=1
           fi
-          for check in fmt lint type test validate; do
+          for check in fmt rustfmt clippy test validate; do
             case "$check" in
               fmt) command=(deno fmt --check) ;;
-              lint) command=(deno lint) ;;
-              type) command=(deno check scripts/*.ts) ;;
-              test) command=(deno test --allow-read --allow-write scripts) ;;
-              validate) command=(deno task validate) ;;
+              rustfmt) command=(cargo fmt --check) ;;
+              clippy) command=(cargo clippy --locked --all-targets -- -D warnings) ;;
+              test) command=(cargo test --locked) ;;
+              validate) command=(target/release/validate-manifests validate) ;;
             esac
             if "${command[@]}" > "$RUNNER_TEMP/static-check.log" 2>&1; then
               printf '\n\n%s: PASS' "$check" >> "$REPORT_FILE"
