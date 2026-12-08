@@ -917,14 +917,14 @@
     ],
     "license": "CC-BY-SA-3.0",
     "homepage": "https://github.com/RobbieNeko/Battle-Maid-Redux-Plus",
-    "version": "0.1.0",
+    "version": "2026.12.8-9c014ac",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/RobbieNeko/Battle-Maid-Redux-Plus/archive/refs/heads/main.zip",
-      "commit_sha": "1eeb06a18ca4c8c9a4d461bb5301010831e88e98"
+      "commit_sha": "9c014aca9779d8c3aca5db327659d71ad83ba122"
     },
     "categories": [
       "content"
@@ -933,7 +933,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-10-29T20:11:19+09:00"
+    "last_updated": "2026-12-08T09:33:26.242Z"
   },
   {
     "schema_version": "1.0",
@@ -2275,14 +2275,14 @@
     ],
     "license": "AGPL-3.0-or-later",
     "homepage": "https://github.com/WishDuck/Cataclysm-BN-Mods/tree/master/DuckPerks",
-    "version": "13.0.11",
+    "version": "13.1.0",
     "dependencies": {
       "bn": ">=0.13.0"
     },
     "source": {
       "type": "github_archive",
-      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.0.11.zip",
-      "commit_sha": "91bcb177e232afd8eac2d6a1c906f9c44fe373af",
+      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.1.0.zip",
+      "commit_sha": "ccab7b548752202fd38a32864a6913c940b9374b",
       "extract_path": "DuckPerks"
     },
     "modinfo_url": "https://raw.githubusercontent.com/WishDuck/Cataclysm-BN-Mods/refs/heads/master/DuckPerks/modinfo.json",
@@ -2292,7 +2292,7 @@
       "type": "tag",
       "regex": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
     },
-    "last_updated": "2026-11-27T06:10:56.375Z"
+    "last_updated": "2026-12-08T09:33:17.961Z"
   },
   {
     "schema_version": "1.0",
@@ -2569,14 +2569,14 @@
     ],
     "license": "AGPL-3.0-or-later",
     "homepage": "https://github.com/WishDuck/Cataclysm-BN-Mods/tree/master/FilthyClothing",
-    "version": "13.0.11",
+    "version": "13.1.0",
     "dependencies": {
       "bn": ">=0.13.0"
     },
     "source": {
       "type": "github_archive",
-      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.0.11.zip",
-      "commit_sha": "91bcb177e232afd8eac2d6a1c906f9c44fe373af",
+      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.1.0.zip",
+      "commit_sha": "ccab7b548752202fd38a32864a6913c940b9374b",
       "extract_path": "FilthyClothing"
     },
     "modinfo_url": "https://raw.githubusercontent.com/WishDuck/Cataclysm-BN-Mods/refs/heads/master/FilthyClothing/modinfo.json",
@@ -2586,7 +2586,7 @@
       "type": "tag",
       "regex": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
     },
-    "last_updated": "2026-11-27T06:10:57.690Z"
+    "last_updated": "2026-12-08T09:33:15.421Z"
   },
   {
     "schema_version": "1.0",
@@ -7337,7 +7337,7 @@
     ],
     "license": "CC-BY-SA-3.0",
     "homepage": "https://github.com/NobleJake/ProjectPackRat/tree/main/transformers_beta2.2",
-    "version": "2026.12.7-9289af1",
+    "version": "2026.12.8-128b50d",
     "dependencies": {
       "bn": ">=0.9.1",
       "jake_s_squirrel_mod": "*"
@@ -7345,7 +7345,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip",
-      "commit_sha": "9289af101dcbadd1eb29fbdec4427255cb4c23e3",
+      "commit_sha": "128b50df1f557c4c2105cffa32e150ec0f30e352",
       "extract_path": "ProjectPackRat-main/transformers_beta2.2"
     },
     "categories": [
@@ -7359,7 +7359,7 @@
       "branch": "main"
     },
     "parent": "jake_s_squirrel_mod",
-    "last_updated": "2026-12-07T05:41:54.830Z"
+    "last_updated": "2026-12-08T09:33:37.926Z"
   },
   {
     "schema_version": "1.0",
@@ -10035,14 +10035,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/NobleJake/ProjectPackRat/tree/main/ProjectSquirrel",
-    "version": "2026.12.7-9289af1",
+    "version": "2026.12.8-128b50d",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip",
-      "commit_sha": "9289af101dcbadd1eb29fbdec4427255cb4c23e3",
+      "commit_sha": "128b50df1f557c4c2105cffa32e150ec0f30e352",
       "extract_path": "ProjectPackRat-main/ProjectSquirrel"
     },
     "categories": [
@@ -10055,6 +10055,6 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-07T05:41:55.939Z"
+    "last_updated": "2026-12-08T09:33:39.009Z"
   }
 ]

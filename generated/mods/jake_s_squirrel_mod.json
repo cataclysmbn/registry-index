@@ -8,7 +8,7 @@
   ],
   "license": "ALL-RIGHTS-RESERVED",
   "homepage": "https://github.com/NobleJake/ProjectPackRat/tree/main/ProjectSquirrel",
-  "version": "2026.12.7-9289af1",
+  "version": "2026.12.8-128b50d",
   "previous_releases": [
     {
       "version": "0.0.0",
@@ -58,6 +58,16 @@
         "extract_path": "ProjectPackRat-main/ProjectSquirrel"
       },
       "released_at": "2026-12-04T12:26:20.187Z"
+    },
+    {
+      "version": "2026.12.7-9289af1",
+      "source": {
+        "type": "github_archive",
+        "url": "https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip",
+        "commit_sha": "9289af101dcbadd1eb29fbdec4427255cb4c23e3",
+        "extract_path": "ProjectPackRat-main/ProjectSquirrel"
+      },
+      "released_at": "2026-12-07T05:41:55.939Z"
     }
   ],
   "dependencies": {
@@ -66,7 +76,7 @@
   "source": {
     "type": "github_archive",
     "url": "https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip",
-    "commit_sha": "9289af101dcbadd1eb29fbdec4427255cb4c23e3",
+    "commit_sha": "128b50df1f557c4c2105cffa32e150ec0f30e352",
     "extract_path": "ProjectPackRat-main/ProjectSquirrel"
   },
   "categories": [
@@ -79,5 +89,5 @@
     "type": "commit",
     "branch": "main"
   },
-  "last_updated": "2026-12-07T05:41:55.939Z"
+  "last_updated": "2026-12-08T09:33:39.009Z"
 }

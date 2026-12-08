@@ -8,7 +8,7 @@ author:
   - Nyaa
 license: CC-BY-SA-3.0
 homepage: "https://github.com/NobleJake/ProjectPackRat/tree/main/transformers_beta2.2"
-version: 2026.12.7-9289af1
+version: 2026.12.8-128b50d
 previous_releases:
   - version: 2.2.0
     source:
@@ -44,13 +44,20 @@ previous_releases:
       commit_sha: 6bc917c6114b6f5e144fa9ce1dc623d7fff6e159
       extract_path: ProjectPackRat-main/transformers_beta2.2
     released_at: "2026-12-04T12:26:18.587Z"
+  - version: 2026.12.7-9289af1
+    source:
+      type: github_archive
+      url: "https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip"
+      commit_sha: 9289af101dcbadd1eb29fbdec4427255cb4c23e3
+      extract_path: ProjectPackRat-main/transformers_beta2.2
+    released_at: "2026-12-07T05:41:54.830Z"
 dependencies:
   bn: ">=0.9.1"
   jake_s_squirrel_mod: "*"
 source:
   type: github_archive
   url: "https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip"
-  commit_sha: 9289af101dcbadd1eb29fbdec4427255cb4c23e3
+  commit_sha: 128b50df1f557c4c2105cffa32e150ec0f30e352
   extract_path: ProjectPackRat-main/transformers_beta2.2
 categories:
   - content
@@ -62,4 +69,4 @@ autoupdate:
   type: commit
   branch: main
 parent: jake_s_squirrel_mod
-last_updated: "2026-12-07T05:41:54.830Z"
+last_updated: "2026-12-08T09:33:37.926Z"

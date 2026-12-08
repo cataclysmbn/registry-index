@@ -33,7 +33,7 @@ This is an automatically generated list of mods in the registry.
 | PLEASE, SET 'Monster evolution scaling factor' DURING IN-GAME WORLD GENERATION AROUND 5.00 FOR PROPER GAMEPLAY EXP |                                                                                                                                           |                                           |                    |                                                                                                                                                                                                          |
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [BN Talk](https://github.com/yct1998/BN_Talk_AI/archive/refs/heads/main.zip)                                                              | Cline                                     | 2026.6.20-8e8255f  | Pure Lua prototype for RimTalk-like NPC dialogue routing in Cataclysm BN. Includes memory, context routing, and a local OpenAI-compatible provider shape.                                                |
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Battle Maid Redux](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)                   | Vermilion                                 | 2026.11.21-c82bd17 | Translated and tweaked version of the original Battle Maid mod, newly revamped. Adds a friendly Shoggoth maid NPC along with lots of maid related gear. See README.md for details                        |
-| ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Battle Maid Redux Plus](https://github.com/RobbieNeko/Battle-Maid-Redux-Plus/archive/refs/heads/main.zip)                                | Vermilion,RobbieNeko                      | 0.1.0              | Translated and tweaked version of the original Battle Maid mod, now with less artifact shenanigans. Adds a friendly Shoggoth maid NPC along with lots of maid related gear.                              |
+| ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Battle Maid Redux Plus](https://github.com/RobbieNeko/Battle-Maid-Redux-Plus/archive/refs/heads/main.zip)                                | Vermilion,RobbieNeko                      | 2026.12.8-9c014ac  | Translated and tweaked version of the original Battle Maid mod, now with less artifact shenanigans. Adds a friendly Shoggoth maid NPC along with lots of maid related gear.                              |
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Bens GF recipes](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)                     | TechyBen                                  | 2026.11.21-c82bd17 | Adds lots of simple gluten free and lactose free alternative recipe options. NOT EXHAUSTIVE.                                                                                                             |
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Bio-Synth Robot expansion](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)           | Jolmar7                                   | 2026.11.21-c82bd17 | Adds electronic and biosynthetic robot enemies along with new robots related locations along with some new gear to the game.                                                                             |
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [BioCo Content](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)                       | Poragon                                   | 2026.11.21-c82bd17 | Adds many bionic centric items, curtosey of BioCo                                                                                                                                                        |
@@ -197,8 +197,8 @@ professions. | |
 fodder. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
-[Duck Perks](https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.0.11.zip)
-| Wishduck | 13.0.11 | Level system mod that gives predominately non-stat based
+[Duck Perks](https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.1.0.zip)
+| Wishduck | 13.1.0 | Level system mod that gives predominately non-stat based
 perks. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmroguelikegallery/Cata-Rogall-Modpack/2b767bdb800949caa1207d8bb571e9c456ee6dc4/BN/ER_cosplay/icon.png)
 |
@@ -247,8 +247,8 @@ Stuff from the Core Region, all the wa | |
 roughly half, instead of one-sixth. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
-[Filthy Clothing](https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.0.11.zip)
-| Wishduck,UNOwenWasMe | 13.0.11 | Filthy clothing restoration mod. | |
+[Filthy Clothing](https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.1.0.zip)
+| Wishduck,UNOwenWasMe | 13.1.0 | Filthy clothing restoration mod. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [FinalFantasyMod](https://github.com/Baratan-creates/BN-FinalFantasyMod/archive/refs/heads/main.zip)
@@ -998,7 +998,7 @@ trailers. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Transformers](https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip)
-| Nyaa | 2026.12.7-9289af1 | Allows Project: Pack Rat mechs to transform between
+| Nyaa | 2026.12.8-128b50d | Allows Project: Pack Rat mechs to transform between
 rideable and autonomous modes. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
@@ -1397,4 +1397,4 @@ more. Machine translated from Japanese. | |
 ![Icon](https://raw.githubusercontent.com/NobleJake/ProjectPackRat/8682733b32eda1b463e9ea58245aaae68cd1a733/ProjectSquirrel/icon.png)
 |
 [프로젝트: 다람쥐](https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip)
-| NakedJake | 2026.12.7-9289af1 | 하이테크 모드. |
+| NakedJake | 2026.12.8-128b50d | 하이테크 모드. |
