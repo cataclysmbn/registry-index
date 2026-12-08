@@ -37,6 +37,11 @@ jobs:
           deno-version: v2.x
           cache: true
 
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with: { workspaces: registry }
+
       - name: Run autoupdate
         working-directory: registry
         run: |
@@ -50,14 +55,14 @@ jobs:
             esac
             target="$target/$MOD_ID.yaml"
           fi
-          deno run -RW --allow-net --allow-env --allow-run=gh src/scripts/autoupdate.ts "$target"
+          cargo run --release --locked -- autoupdate "$target"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           MOD_ID: ${{ github.event.inputs.mod_id }}
 
       - name: Regenerate index files
         working-directory: registry
-        run: deno run -RW --allow-run=git src/scripts/generate.ts ../registry-index/manifests ../registry-index/generated
+        run: cargo run --release --locked -- generate ../registry-index/manifests ../registry-index/generated
 
       - name: Format registry-index files
         run: deno fmt registry-index
