@@ -917,14 +917,14 @@
     ],
     "license": "CC-BY-SA-3.0",
     "homepage": "https://github.com/RobbieNeko/Battle-Maid-Redux-Plus",
-    "version": "2026.12.8-9c014ac",
+    "version": "2026.12.9-c1a7146",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/RobbieNeko/Battle-Maid-Redux-Plus/archive/refs/heads/main.zip",
-      "commit_sha": "9c014aca9779d8c3aca5db327659d71ad83ba122"
+      "commit_sha": "c1a7146902767c33e39f1feb4aa5cba428b12a88"
     },
     "categories": [
       "content"
@@ -933,7 +933,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-08T09:33:26.242Z"
+    "last_updated": "2026-12-09T09:00:00.541Z"
   },
   {
     "schema_version": "1.0",
@@ -3651,14 +3651,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/chaosvolt/MST_Extra_Mod/tree/master/MST_Extra_BN",
-    "version": "2026.11.14-5f9dbfe",
+    "version": "2026.12.9-540c3b3",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/chaosvolt/MST_Extra_Mod/archive/refs/heads/master.zip",
-      "commit_sha": "5f9dbfef550d5c140865ce5f6a32c40eb34c07ca",
+      "commit_sha": "540c3b37076dc206b11c5eac817204c12d722a0b",
       "extract_path": "MST_Extra_BN"
     },
     "categories": [
@@ -3670,7 +3670,7 @@
       "type": "commit",
       "branch": "master"
     },
-    "last_updated": "2026-11-14T04:29:43.100Z"
+    "last_updated": "2026-12-09T08:59:40.409Z"
   },
   {
     "schema_version": "1.0",
