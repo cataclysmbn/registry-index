@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "id": "GOV_BANDITS_KAI_R",
+  "display_name": "Add Bandits Extended+",
+  "short_description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that",
+  "description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that patrol the wastelands looking for things to kill, each with a custom AI.",
+  "author": [
+    "GovTD/Karl_Keimov, Jolmar7"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "homepage": "https://github.com/ChrisLR/AgentsExpanded-BN",
+  "version": "0.0.0",
+  "dependencies": {
+    "bn": ">=0.9.1"
+  },
+  "source": {
+    "type": "github_archive",
+    "url": "https://github.com/ChrisLR/AgentsExpanded-BN/archive/refs/heads/main.zip",
+    "commit_sha": "da0bb6f472730986c32228cc94c82e93c7b2f2dc"
+  },
+  "categories": [
+    "creatures",
+    "content",
+    "buildings"
+  ],
+  "autoupdate": {
+    "type": "commit",
+    "branch": "main"
+  },
+  "last_updated": "2026-12-13T00:33:18+09:00"
+}

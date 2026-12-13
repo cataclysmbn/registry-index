@@ -9,7 +9,7 @@
   ],
   "license": "AGPL-3.0-or-later",
   "homepage": "https://github.com/WishDuck/Cataclysm-BN-Mods/tree/master/DuckPerks",
-  "version": "13.1.0",
+  "version": "13.1.1",
   "previous_releases": [
     {
       "version": "13.0.3",
@@ -58,6 +58,16 @@
         "extract_path": "DuckPerks"
       },
       "released_at": "2026-11-27T06:10:56.375Z"
+    },
+    {
+      "version": "13.1.0",
+      "source": {
+        "type": "github_archive",
+        "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.1.0.zip",
+        "commit_sha": "ccab7b548752202fd38a32864a6913c940b9374b",
+        "extract_path": "DuckPerks"
+      },
+      "released_at": "2026-12-08T09:33:17.961Z"
     }
   ],
   "dependencies": {
@@ -65,8 +75,8 @@
   },
   "source": {
     "type": "github_archive",
-    "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.1.0.zip",
-    "commit_sha": "ccab7b548752202fd38a32864a6913c940b9374b",
+    "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.1.1.zip",
+    "commit_sha": "f65550bef15f342d334baf884f932cc43c18372c",
     "extract_path": "DuckPerks"
   },
   "modinfo_url": "https://raw.githubusercontent.com/WishDuck/Cataclysm-BN-Mods/refs/heads/master/DuckPerks/modinfo.json",
@@ -76,5 +86,5 @@
     "type": "tag",
     "regex": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
   },
-  "last_updated": "2026-12-08T09:33:17.961Z"
+  "last_updated": "2026-12-13T11:09:44.030Z"
 }

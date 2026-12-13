@@ -103,6 +103,37 @@
   },
   {
     "schema_version": "1.0",
+    "id": "GOV_BANDITS_KAI_R",
+    "display_name": "Add Bandits Extended+",
+    "short_description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that",
+    "description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that patrol the wastelands looking for things to kill, each with a custom AI.",
+    "author": [
+      "GovTD/Karl_Keimov, Jolmar7"
+    ],
+    "license": "CC-BY-SA-4.0",
+    "homepage": "https://github.com/ChrisLR/AgentsExpanded-BN",
+    "version": "0.0.0",
+    "dependencies": {
+      "bn": ">=0.9.1"
+    },
+    "source": {
+      "type": "github_archive",
+      "url": "https://github.com/ChrisLR/AgentsExpanded-BN/archive/refs/heads/main.zip",
+      "commit_sha": "da0bb6f472730986c32228cc94c82e93c7b2f2dc"
+    },
+    "categories": [
+      "creatures",
+      "content",
+      "buildings"
+    ],
+    "autoupdate": {
+      "type": "commit",
+      "branch": "main"
+    },
+    "last_updated": "2026-12-13T00:33:18+09:00"
+  },
+  {
+    "schema_version": "1.0",
     "id": "aaa",
     "display_name": "Adurnsyl's Assorted Arms and Armour",
     "short_description": "This addon adds more real-world military equipment into the game. Blacklist removed due to Malkeus' Greed.",
@@ -2275,14 +2306,14 @@
     ],
     "license": "AGPL-3.0-or-later",
     "homepage": "https://github.com/WishDuck/Cataclysm-BN-Mods/tree/master/DuckPerks",
-    "version": "13.1.0",
+    "version": "13.1.1",
     "dependencies": {
       "bn": ">=0.13.0"
     },
     "source": {
       "type": "github_archive",
-      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.1.0.zip",
-      "commit_sha": "ccab7b548752202fd38a32864a6913c940b9374b",
+      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.1.1.zip",
+      "commit_sha": "f65550bef15f342d334baf884f932cc43c18372c",
       "extract_path": "DuckPerks"
     },
     "modinfo_url": "https://raw.githubusercontent.com/WishDuck/Cataclysm-BN-Mods/refs/heads/master/DuckPerks/modinfo.json",
@@ -2292,7 +2323,7 @@
       "type": "tag",
       "regex": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
     },
-    "last_updated": "2026-12-08T09:33:17.961Z"
+    "last_updated": "2026-12-13T11:09:44.030Z"
   },
   {
     "schema_version": "1.0",
@@ -2569,14 +2600,14 @@
     ],
     "license": "AGPL-3.0-or-later",
     "homepage": "https://github.com/WishDuck/Cataclysm-BN-Mods/tree/master/FilthyClothing",
-    "version": "13.1.0",
+    "version": "13.1.1",
     "dependencies": {
       "bn": ">=0.13.0"
     },
     "source": {
       "type": "github_archive",
-      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.1.0.zip",
-      "commit_sha": "ccab7b548752202fd38a32864a6913c940b9374b",
+      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.1.1.zip",
+      "commit_sha": "f65550bef15f342d334baf884f932cc43c18372c",
       "extract_path": "FilthyClothing"
     },
     "modinfo_url": "https://raw.githubusercontent.com/WishDuck/Cataclysm-BN-Mods/refs/heads/master/FilthyClothing/modinfo.json",
@@ -2586,7 +2617,7 @@
       "type": "tag",
       "regex": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
     },
-    "last_updated": "2026-12-08T09:33:15.421Z"
+    "last_updated": "2026-12-13T11:09:40.477Z"
   },
   {
     "schema_version": "1.0",
