@@ -318,7 +318,7 @@ fungal fa | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Hope against the Dark](https://github.com/yay855/Hope-in-the-Dark/archive/refs/heads/main.zip)
-| 10taiSenshi,ChorusSystem | 2026.10.2-7fb0653 | Magical Girl Content. Adds
+| 10taiSenshi,ChorusSystem | 2026.12.18-814d50c | Magical Girl Content. Adds
 unique professions with different perks to hopefully cater to trying out a
 different style of play. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
@@ -459,8 +459,8 @@ with a survivors village. | |
 obtain metal material. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
-[Mind Over Matter (BN)](https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/archive/refs/tags/2026.12.11.zip)
-| Standing-Storm (original),Mike Cantrell (BN port) | 2026.12.11 | Psionics:
+[Mind Over Matter (BN)](https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/archive/refs/tags/2026.12.17.zip)
+| Standing-Storm (original),Mike Cantrell (BN port) | 2026.12.17 | Psionics:
 nine psychic power paths. A Lua-based port of the Mind Over Matter mod from
 Cataclysm: DDA. Pinned upstream: CDDA master 69df2e4 (2026-07-04). | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)

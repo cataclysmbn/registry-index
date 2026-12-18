@@ -3029,14 +3029,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/yay855/Hope-in-the-Dark/tree/main/Hope-in-the-dark",
-    "version": "2026.10.2-7fb0653",
+    "version": "2026.12.18-814d50c",
     "dependencies": {
       "magicalnights": "*"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/yay855/Hope-in-the-Dark/archive/refs/heads/main.zip",
-      "commit_sha": "7fb0653d543f0d3e753dd545a4260f77ec403b65",
+      "commit_sha": "814d50ca521003b1f06a9bb146ef9a83b7ed66f4",
       "extract_path": "Hope-in-the-dark"
     },
     "categories": [
@@ -3048,7 +3048,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-10-02T03:33:42.845Z"
+    "last_updated": "2026-12-18T03:34:49.889Z"
   },
   {
     "schema_version": "1.0",
@@ -3950,14 +3950,14 @@
     ],
     "license": "CC-BY-SA-4.0",
     "homepage": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/tree/main/mindovermatter_bn",
-    "version": "2026.12.11",
+    "version": "2026.12.17",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
-      "url": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/archive/refs/tags/2026.12.11.zip",
-      "commit_sha": "c9c1e326b8f408e224cecdf5797aea41bdd80604",
+      "url": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/archive/refs/tags/2026.12.17.zip",
+      "commit_sha": "b1da09ca806ab609368338a8f24afbf9e9e3407e",
       "extract_path": "mindovermatter_bn"
     },
     "autoupdate": {
@@ -3965,7 +3965,7 @@
       "update_url": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights",
       "regex": "^[0-9]{4}\\.[0-9]+\\.[0-9]+(-.+)?$"
     },
-    "last_updated": "2026-12-12T13:17:22.107Z"
+    "last_updated": "2026-12-18T03:35:00.780Z"
   },
   {
     "schema_version": "1.0",
