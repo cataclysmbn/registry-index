@@ -1,0 +1,3 @@
+[alias]
+validate = "run --release --quiet --bin validate-manifests -- validate"
+check-urls = "run --release --quiet --bin validate-manifests -- check-urls"

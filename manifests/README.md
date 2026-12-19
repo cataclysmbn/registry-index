@@ -12,7 +12,7 @@ This directory contains mod manifests for the BN mod registry.
 
 1. Create a new YAML file with your mod's ID
 2. Fill in all required fields (see schema below)
-3. Run `deno task validate` to check your manifest
+3. Run `cargo validate` to check your manifest
 4. Submit a pull request
 
 ## Required Fields
@@ -84,9 +84,16 @@ tag such as `Release` cannot be autoupdated.
 
 ## Validation
 
-Run these commands to validate your manifest:
+Install a Rust toolchain ([rustup](https://rustup.rs)), then run these commands
+from the repository root to validate your manifest:
 
 ```bash
-deno task validate           # Parse every non-template manifest and validate the generated schema and semantic rules
-deno task check-urls         # Also check source/icon/modinfo URLs and GitHub tag/commit updater behavior
+cargo validate               # Parse every non-template manifest and validate the generated schema and semantic rules
+cargo check-urls             # Also check source/modinfo URLs and GitHub tag/commit updater behavior
+cargo validate manifests/your_mod.yaml   # Check only the given files or directories
 ```
+
+`cargo validate` and `cargo check-urls` are aliases for the `validate-manifests`
+binary (see `.cargo/config.toml`). The issue workflow runs the `issue-manifest`
+binary to write `manifests/<id>.yaml` from the manifest issue form. Run
+`cargo test` after you change the tooling in `src/` or the workflows.
