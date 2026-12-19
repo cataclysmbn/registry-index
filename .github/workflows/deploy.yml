@@ -38,6 +38,12 @@ jobs:
       - uses: denoland/setup-deno@v2
         with: { deno-version: v2.x, cache: true }
 
+      # Install Rust: `deno task build` runs the registry CLI to validate manifests and generate data.
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with: { workspaces: registry }
+
       - name: Build site
         working-directory: registry
         run: deno task build
