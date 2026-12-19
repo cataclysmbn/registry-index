@@ -64,6 +64,7 @@ jobs:
         working-directory: registry
         run: cargo run --release --locked -- generate ../registry-index/manifests ../registry-index/generated
 
+      # Keep deno fmt: the pull request checks in this repository run `deno fmt --check`.
       - name: Format registry-index files
         run: deno fmt registry-index
 
