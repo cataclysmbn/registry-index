@@ -2306,14 +2306,14 @@
     ],
     "license": "AGPL-3.0-or-later",
     "homepage": "https://github.com/WishDuck/Cataclysm-BN-Mods/tree/master/DuckPerks",
-    "version": "13.1.1",
+    "version": "14.0.0",
     "dependencies": {
       "bn": ">=0.13.0"
     },
     "source": {
       "type": "github_archive",
-      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.1.1.zip",
-      "commit_sha": "f65550bef15f342d334baf884f932cc43c18372c",
+      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/14.0.0.zip",
+      "commit_sha": "0ab4b25403606b564a5c217a626fe8339eae2d08",
       "extract_path": "DuckPerks"
     },
     "modinfo_url": "https://raw.githubusercontent.com/WishDuck/Cataclysm-BN-Mods/refs/heads/master/DuckPerks/modinfo.json",
@@ -2323,7 +2323,7 @@
       "type": "tag",
       "regex": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
     },
-    "last_updated": "2026-12-13T11:09:44.030Z"
+    "last_updated": "2026-12-20T03:11:08.340Z"
   },
   {
     "schema_version": "1.0",
@@ -2600,14 +2600,14 @@
     ],
     "license": "AGPL-3.0-or-later",
     "homepage": "https://github.com/WishDuck/Cataclysm-BN-Mods/tree/master/FilthyClothing",
-    "version": "13.1.1",
+    "version": "14.0.0",
     "dependencies": {
       "bn": ">=0.13.0"
     },
     "source": {
       "type": "github_archive",
-      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.1.1.zip",
-      "commit_sha": "f65550bef15f342d334baf884f932cc43c18372c",
+      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/14.0.0.zip",
+      "commit_sha": "0ab4b25403606b564a5c217a626fe8339eae2d08",
       "extract_path": "FilthyClothing"
     },
     "modinfo_url": "https://raw.githubusercontent.com/WishDuck/Cataclysm-BN-Mods/refs/heads/master/FilthyClothing/modinfo.json",
@@ -2617,7 +2617,7 @@
       "type": "tag",
       "regex": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
     },
-    "last_updated": "2026-12-13T11:09:40.477Z"
+    "last_updated": "2026-12-20T03:11:09.713Z"
   },
   {
     "schema_version": "1.0",
@@ -3950,14 +3950,14 @@
     ],
     "license": "CC-BY-SA-4.0",
     "homepage": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/tree/main/mindovermatter_bn",
-    "version": "2026.12.18-E",
+    "version": "2026.12.19",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
-      "url": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/archive/refs/tags/2026.12.18-E.zip",
-      "commit_sha": "2d0212dcd37680b4b62cfcbb8ec78d53048058c6",
+      "url": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/archive/refs/tags/2026.12.19.zip",
+      "commit_sha": "f1855a445c81c4edf3503bdf96ace71cefa4b528",
       "extract_path": "mindovermatter_bn"
     },
     "autoupdate": {
@@ -3965,7 +3965,7 @@
       "update_url": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights",
       "regex": "^[0-9]{4}\\.[0-9]+\\.[0-9]+(-.+)?$"
     },
-    "last_updated": "2026-12-19T03:30:07.801Z"
+    "last_updated": "2026-12-20T03:11:16.062Z"
   },
   {
     "schema_version": "1.0",
