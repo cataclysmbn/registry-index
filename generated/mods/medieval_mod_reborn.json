@@ -9,7 +9,7 @@
   ],
   "license": "ALL-RIGHTS-RESERVED",
   "homepage": "https://github.com/chaosvolt/cdda_medieval_mod_reborn/tree/master/Medieval_Mod_Reborn_BN",
-  "version": "2026.11.14-763b175",
+  "version": "2026.12.21-cd3acba",
   "previous_releases": [
     {
       "version": "0.0.0",
@@ -210,6 +210,16 @@
         "extract_path": "Medieval_Mod_Reborn_BN"
       },
       "released_at": "2026-11-10T05:42:35.470Z"
+    },
+    {
+      "version": "2026.11.14-763b175",
+      "source": {
+        "type": "github_archive",
+        "url": "https://github.com/chaosvolt/cdda_medieval_mod_reborn/archive/refs/heads/master.zip",
+        "commit_sha": "763b175d2be9d1d21b914712a0fdec342079ab25",
+        "extract_path": "Medieval_Mod_Reborn_BN"
+      },
+      "released_at": "2026-11-14T04:29:42.738Z"
     }
   ],
   "dependencies": {
@@ -218,7 +228,7 @@
   "source": {
     "type": "github_archive",
     "url": "https://github.com/chaosvolt/cdda_medieval_mod_reborn/archive/refs/heads/master.zip",
-    "commit_sha": "763b175d2be9d1d21b914712a0fdec342079ab25",
+    "commit_sha": "cd3acba15740d45c7207a3341e112ed5709fb55e",
     "extract_path": "Medieval_Mod_Reborn_BN"
   },
   "categories": [
@@ -230,5 +240,5 @@
     "type": "commit",
     "branch": "master"
   },
-  "last_updated": "2026-11-14T04:29:42.738Z"
+  "last_updated": "2026-12-21T03:33:37.535Z"
 }

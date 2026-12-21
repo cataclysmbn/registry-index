@@ -9,7 +9,7 @@ author:
 license: CC-BY-SA-3.0
 homepage: >-
   https://github.com/Noctifer-de-Mortem/nocts_cata_mod/tree/master/Patchmods/BN_Cata++_ExoticAmmo_Patch
-version: 2026.12.6-05ac47f
+version: 2026.12.21-29a585d
 previous_releases:
   - version: 0.0.0
     source:
@@ -411,6 +411,14 @@ previous_releases:
       commit_sha: 8457e231057e14b99769336ba04689914800bd81
       extract_path: Patchmods/BN_Cata++_ExoticAmmo_Patch
     released_at: "2026-12-03T23:13:20.873Z"
+  - version: 2026.12.6-05ac47f
+    source:
+      type: github_archive
+      url: >-
+        https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip
+      commit_sha: 05ac47ffad2cdb39f05950bd10386a7eaeb23538
+      extract_path: Patchmods/BN_Cata++_ExoticAmmo_Patch
+    released_at: "2026-12-06T05:17:42.787Z"
 yanked:
   reason: Replaced by mod_interactions.
 dependencies:
@@ -421,7 +429,7 @@ source:
   type: github_archive
   url: >-
     https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip
-  commit_sha: 05ac47ffad2cdb39f05950bd10386a7eaeb23538
+  commit_sha: 29a585d501449a1ba64a89b167bd675de4a8a00d
   extract_path: Patchmods/BN_Cata++_ExoticAmmo_Patch
 categories:
   - misc_additions
@@ -432,4 +440,4 @@ autoupdate:
   type: commit
   branch: master
 parent: cata
-last_updated: "2026-12-06T05:17:42.787Z"
+last_updated: "2026-12-21T03:33:21.012Z"

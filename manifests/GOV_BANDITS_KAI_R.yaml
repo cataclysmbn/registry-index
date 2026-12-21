@@ -14,13 +14,13 @@ author:
   - "GovTD/Karl_Keimov, Jolmar7"
 license: CC-BY-SA-4.0
 homepage: "https://github.com/ChrisLR/AgentsExpanded-BN"
-version: 0.0.0
+version: 2026.12.21-c5ba531
 dependencies:
   bn: ">=0.9.1"
 source:
   type: github_archive
   url: "https://github.com/ChrisLR/AgentsExpanded-BN/archive/refs/heads/main.zip"
-  commit_sha: da0bb6f472730986c32228cc94c82e93c7b2f2dc
+  commit_sha: c5ba531387bcc23433fbe117099c7c0734fbdad3
 categories:
   - creatures
   - content
@@ -28,3 +28,10 @@ categories:
 autoupdate:
   type: commit
   branch: main
+last_updated: "2026-12-21T03:33:38.516Z"
+previous_releases:
+  - version: 0.0.0
+    source:
+      type: github_archive
+      url: "https://github.com/ChrisLR/AgentsExpanded-BN/archive/refs/heads/main.zip"
+      commit_sha: da0bb6f472730986c32228cc94c82e93c7b2f2dc

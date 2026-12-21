@@ -112,14 +112,14 @@
     ],
     "license": "CC-BY-SA-4.0",
     "homepage": "https://github.com/ChrisLR/AgentsExpanded-BN",
-    "version": "0.0.0",
+    "version": "2026.12.21-c5ba531",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/ChrisLR/AgentsExpanded-BN/archive/refs/heads/main.zip",
-      "commit_sha": "da0bb6f472730986c32228cc94c82e93c7b2f2dc"
+      "commit_sha": "c5ba531387bcc23433fbe117099c7c0734fbdad3"
     },
     "categories": [
       "creatures",
@@ -130,7 +130,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-13T00:33:18+09:00"
+    "last_updated": "2026-12-21T03:33:38.516Z"
   },
   {
     "schema_version": "1.0",
@@ -554,7 +554,7 @@
     ],
     "license": "CC-BY-SA-3.0",
     "homepage": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/tree/master/Patchmods/BN_Arcana_Cata++_Patch",
-    "version": "2026.12.6-05ac47f",
+    "version": "2026.12.21-29a585d",
     "yanked": {
       "reason": "Replaced by mod_interactions."
     },
@@ -566,7 +566,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip",
-      "commit_sha": "05ac47ffad2cdb39f05950bd10386a7eaeb23538",
+      "commit_sha": "29a585d501449a1ba64a89b167bd675de4a8a00d",
       "extract_path": "Patchmods/BN_Arcana_Cata++_Patch"
     },
     "categories": [
@@ -579,7 +579,7 @@
       "branch": "master"
     },
     "parent": "arcana",
-    "last_updated": "2026-12-06T05:17:43.790Z"
+    "last_updated": "2026-12-21T03:33:42.519Z"
   },
   {
     "schema_version": "1.0",
@@ -1640,7 +1640,7 @@
     ],
     "license": "CC-BY-SA-3.0",
     "homepage": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/tree/master/Patchmods/BN_Cata++_ExoticAmmo_Patch",
-    "version": "2026.12.6-05ac47f",
+    "version": "2026.12.21-29a585d",
     "yanked": {
       "reason": "Replaced by mod_interactions."
     },
@@ -1652,7 +1652,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip",
-      "commit_sha": "05ac47ffad2cdb39f05950bd10386a7eaeb23538",
+      "commit_sha": "29a585d501449a1ba64a89b167bd675de4a8a00d",
       "extract_path": "Patchmods/BN_Cata++_ExoticAmmo_Patch"
     },
     "categories": [
@@ -1665,7 +1665,7 @@
       "branch": "master"
     },
     "parent": "cata",
-    "last_updated": "2026-12-06T05:17:42.787Z"
+    "last_updated": "2026-12-21T03:33:21.012Z"
   },
   {
     "schema_version": "1.0",
@@ -1678,14 +1678,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/tree/master/nocts_cata_mod_BN",
-    "version": "2026.12.6-05ac47f",
+    "version": "2026.12.21-29a585d",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip",
-      "commit_sha": "05ac47ffad2cdb39f05950bd10386a7eaeb23538",
+      "commit_sha": "29a585d501449a1ba64a89b167bd675de4a8a00d",
       "extract_path": "nocts_cata_mod_BN"
     },
     "categories": [
@@ -1697,7 +1697,7 @@
       "type": "commit",
       "branch": "master"
     },
-    "last_updated": "2026-12-06T05:17:51.071Z"
+    "last_updated": "2026-12-21T03:33:43.244Z"
   },
   {
     "schema_version": "1.0",
@@ -3849,14 +3849,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/chaosvolt/cdda_medieval_mod_reborn/tree/master/Medieval_Mod_Reborn_BN",
-    "version": "2026.11.14-763b175",
+    "version": "2026.12.21-cd3acba",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/chaosvolt/cdda_medieval_mod_reborn/archive/refs/heads/master.zip",
-      "commit_sha": "763b175d2be9d1d21b914712a0fdec342079ab25",
+      "commit_sha": "cd3acba15740d45c7207a3341e112ed5709fb55e",
       "extract_path": "Medieval_Mod_Reborn_BN"
     },
     "categories": [
@@ -3868,7 +3868,7 @@
       "type": "commit",
       "branch": "master"
     },
-    "last_updated": "2026-11-14T04:29:42.738Z"
+    "last_updated": "2026-12-21T03:33:37.535Z"
   },
   {
     "schema_version": "1.0",
@@ -7368,7 +7368,7 @@
     ],
     "license": "CC-BY-SA-3.0",
     "homepage": "https://github.com/NobleJake/ProjectPackRat/tree/main/transformers_beta2.2",
-    "version": "2026.12.8-128b50d",
+    "version": "2026.12.21-9da3a11",
     "dependencies": {
       "bn": ">=0.9.1",
       "jake_s_squirrel_mod": "*"
@@ -7376,7 +7376,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip",
-      "commit_sha": "128b50df1f557c4c2105cffa32e150ec0f30e352",
+      "commit_sha": "9da3a11fb3622b991509cd721d3ff91d5883c26b",
       "extract_path": "ProjectPackRat-main/transformers_beta2.2"
     },
     "categories": [
@@ -7390,7 +7390,7 @@
       "branch": "main"
     },
     "parent": "jake_s_squirrel_mod",
-    "last_updated": "2026-12-08T09:33:37.926Z"
+    "last_updated": "2026-12-21T03:33:27.924Z"
   },
   {
     "schema_version": "1.0",
@@ -10066,14 +10066,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/NobleJake/ProjectPackRat/tree/main/ProjectSquirrel",
-    "version": "2026.12.8-128b50d",
+    "version": "2026.12.21-9da3a11",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip",
-      "commit_sha": "128b50df1f557c4c2105cffa32e150ec0f30e352",
+      "commit_sha": "9da3a11fb3622b991509cd721d3ff91d5883c26b",
       "extract_path": "ProjectPackRat-main/ProjectSquirrel"
     },
     "categories": [
@@ -10086,6 +10086,6 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-08T09:33:39.009Z"
+    "last_updated": "2026-12-21T03:33:41.887Z"
   }
 ]
