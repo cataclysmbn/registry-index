@@ -9,7 +9,7 @@
   ],
   "license": "ALL-RIGHTS-RESERVED",
   "homepage": "https://github.com/thelonestander/Lones-atomic-additions/tree/main/Cata++ patch mod",
-  "version": "2026.12.17-5491448",
+  "version": "2026.12.22-e8b7b5f",
   "previous_releases": [
     {
       "version": "0.0.0",
@@ -220,6 +220,16 @@
         "extract_path": "Cata++ patch mod"
       },
       "released_at": "2026-11-16T04:16:08.788Z"
+    },
+    {
+      "version": "2026.12.17-5491448",
+      "source": {
+        "type": "github_archive",
+        "url": "https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip",
+        "commit_sha": "54914485ba45e95f59855b5e563783c16e46fd05",
+        "extract_path": "Cata++ patch mod"
+      },
+      "released_at": "2026-12-17T04:14:18.812Z"
     }
   ],
   "dependencies": {
@@ -229,7 +239,7 @@
   "source": {
     "type": "github_archive",
     "url": "https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip",
-    "commit_sha": "54914485ba45e95f59855b5e563783c16e46fd05",
+    "commit_sha": "e8b7b5f82cc6a674c1ced4a741a524dbe54a3166",
     "extract_path": "Cata++ patch mod"
   },
   "categories": [
@@ -241,5 +251,5 @@
     "type": "commit",
     "branch": "main"
   },
-  "last_updated": "2026-12-17T04:14:18.812Z"
+  "last_updated": "2026-12-22T05:07:15.243Z"
 }

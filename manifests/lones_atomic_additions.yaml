@@ -9,7 +9,7 @@ license: ALL-RIGHTS-RESERVED
 homepage: >-
   https://github.com/thelonestander/Lones-atomic-additions/tree/main/Lones
   Atomic additions
-version: 2026.12.17-5491448
+version: 2026.12.22-e8b7b5f
 previous_releases:
   - version: 0.0.0
     source:
@@ -179,13 +179,21 @@ previous_releases:
       commit_sha: 410f709c90f7f37841b55216a2b53d124e72627f
       extract_path: Lones Atomic additions
     released_at: "2026-11-16T04:16:03.072Z"
+  - version: 2026.12.17-5491448
+    source:
+      type: github_archive
+      url: >-
+        https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip
+      commit_sha: 54914485ba45e95f59855b5e563783c16e46fd05
+      extract_path: Lones Atomic additions
+    released_at: "2026-12-17T04:14:14.291Z"
 dependencies:
   bn: ">=0.9.1"
 source:
   type: github_archive
   url: >-
     https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip
-  commit_sha: 54914485ba45e95f59855b5e563783c16e46fd05
+  commit_sha: e8b7b5f82cc6a674c1ced4a741a524dbe54a3166
   extract_path: Lones Atomic additions
 categories:
   - content
@@ -195,4 +203,4 @@ uses_lua: false
 autoupdate:
   type: commit
   branch: main
-last_updated: "2026-12-17T04:14:14.291Z"
+last_updated: "2026-12-22T05:07:02.298Z"
