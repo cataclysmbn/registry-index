@@ -10,7 +10,7 @@
   ],
   "license": "AGPL-3.0-or-later",
   "homepage": "https://github.com/WishDuck/Cataclysm-BN-Mods/tree/master/FilthyClothing",
-  "version": "14.0.0",
+  "version": "14.0.1",
   "previous_releases": [
     {
       "version": "13.0.3",
@@ -79,6 +79,16 @@
         "extract_path": "FilthyClothing"
       },
       "released_at": "2026-12-13T11:09:40.477Z"
+    },
+    {
+      "version": "14.0.0",
+      "source": {
+        "type": "github_archive",
+        "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/14.0.0.zip",
+        "commit_sha": "0ab4b25403606b564a5c217a626fe8339eae2d08",
+        "extract_path": "FilthyClothing"
+      },
+      "released_at": "2026-12-20T03:11:09.713Z"
     }
   ],
   "dependencies": {
@@ -86,8 +96,8 @@
   },
   "source": {
     "type": "github_archive",
-    "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/14.0.0.zip",
-    "commit_sha": "0ab4b25403606b564a5c217a626fe8339eae2d08",
+    "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/14.0.1.zip",
+    "commit_sha": "a545aaa539dd8015c45d5d633b5ecc4039f5b215",
     "extract_path": "FilthyClothing"
   },
   "modinfo_url": "https://raw.githubusercontent.com/WishDuck/Cataclysm-BN-Mods/refs/heads/master/FilthyClothing/modinfo.json",
@@ -97,5 +107,5 @@
     "type": "tag",
     "regex": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
   },
-  "last_updated": "2026-12-20T03:11:09.713Z"
+  "last_updated": "2026-12-24T04:31:18.865Z"
 }

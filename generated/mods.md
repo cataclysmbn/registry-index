@@ -6,8 +6,8 @@ This is an automatically generated list of mods in the registry.
 | ------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [3x Healing](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)                          | Shard                                     | 2026.11.21-c82bd17 | Triples base healing rate.                                                                                                                                                                               |
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Abrahms Recipes 1](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)                   | MrAbrahms                                 | 2026.11.21-c82bd17 | Adds some simple recipes, ingredients and meals that don't require advanced tools to make. Also adds some slightly overpowered historical and mythical melee weapons from Europe, China and Japan        |
-| ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Add Bandits Extended+](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)               | GovTD/Karl_Keimov, Jolmar7                | 2026.11.21-c82bd17 | Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that  |
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Add Bandits Extended+](https://github.com/ChrisLR/AgentsExpanded-BN/archive/refs/heads/main.zip)                                         | GovTD/Karl_Keimov, Jolmar7                | 2026.12.21-c5ba531 | Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that  |
+| ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Add Bandits Extended+](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)               | GovTD/Karl_Keimov, Jolmar7                | 2026.11.21-c82bd17 | Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that  |
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Adurnsyl's Assorted Arms and Armour](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip) | Adurnsyl                                  | 2026.11.21-c82bd17 | This addon adds more real-world military equipment into the game. Blacklist removed due to Malkeus' Greed.                                                                                               |
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Advanced Gear](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)                       | Shard                                     | 2026.11.21-c82bd17 | Extremely high-end items mod based around nanotech crafting and 3D printing, with basic materials that can be found in labs, mutations to be added later.                                                |
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Advanced Technologies](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)               | Kane,MechMaster2.0                        | 2026.11.21-c82bd17 | Adds advanced craftable vehicle parts, mech parts to craft vehicle mechs, craftable blob cyborgs, some new robots, some new armors, weapons and crafting.                                                |
@@ -198,8 +198,8 @@ professions. | |
 fodder. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
-[Duck Perks](https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/14.0.0.zip)
-| Wishduck | 14.0.0 | Level system mod that gives predominately non-stat based
+[Duck Perks](https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/14.0.1.zip)
+| Wishduck | 14.0.1 | Level system mod that gives predominately non-stat based
 perks. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmroguelikegallery/Cata-Rogall-Modpack/2b767bdb800949caa1207d8bb571e9c456ee6dc4/BN/ER_cosplay/icon.png)
 |
@@ -248,8 +248,8 @@ Stuff from the Core Region, all the wa | |
 roughly half, instead of one-sixth. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
-[Filthy Clothing](https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/14.0.0.zip)
-| Wishduck,UNOwenWasMe | 14.0.0 | Filthy clothing restoration mod. | |
+[Filthy Clothing](https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/14.0.1.zip)
+| Wishduck,UNOwenWasMe | 14.0.1 | Filthy clothing restoration mod. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [FinalFantasyMod](https://github.com/Baratan-creates/BN-FinalFantasyMod/archive/refs/heads/main.zip)
@@ -389,7 +389,7 @@ fancy needs. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Lones Augmented Arsenal](https://github.com/thelonestander/Lones-Augmented-Arsenal/archive/refs/heads/main.zip)
-| Thelonestander | 2026.12.23-044e84d | Adds many new atomic gears to BN! | |
+| Thelonestander | 2026.12.24-91c07aa | Adds many new atomic gears to BN! | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Lones Cata++ patchmod](https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip)
@@ -398,7 +398,7 @@ used for cata++. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Lones Soda mod](https://github.com/thelonestander/Lones-soda-mod/archive/refs/heads/main.zip)
-| thelonestander | 2026.11.14-12287bd | A mod that adds many new flavors of coke
+| thelonestander | 2026.12.24-0f595e4 | A mod that adds many new flavors of coke
 to find | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |

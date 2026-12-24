@@ -69,6 +69,37 @@
   },
   {
     "schema_version": "1.0",
+    "id": "GOV_BANDITS_KAI_R",
+    "display_name": "Add Bandits Extended+",
+    "short_description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that",
+    "description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that patrol the wastelands looking for things to kill, each with a custom AI.",
+    "author": [
+      "GovTD/Karl_Keimov, Jolmar7"
+    ],
+    "license": "CC-BY-SA-4.0",
+    "homepage": "https://github.com/ChrisLR/AgentsExpanded-BN",
+    "version": "2026.12.21-c5ba531",
+    "dependencies": {
+      "bn": ">=0.9.1"
+    },
+    "source": {
+      "type": "github_archive",
+      "url": "https://github.com/ChrisLR/AgentsExpanded-BN/archive/refs/heads/main.zip",
+      "commit_sha": "c5ba531387bcc23433fbe117099c7c0734fbdad3"
+    },
+    "categories": [
+      "creatures",
+      "content",
+      "buildings"
+    ],
+    "autoupdate": {
+      "type": "commit",
+      "branch": "main"
+    },
+    "last_updated": "2026-12-21T03:33:38.516Z"
+  },
+  {
+    "schema_version": "1.0",
     "id": "gov_bandits_kai_r",
     "display_name": "Add Bandits Extended+",
     "short_description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that",
@@ -100,37 +131,6 @@
       "branch": "master"
     },
     "last_updated": "2026-11-21T02:49:04.777Z"
-  },
-  {
-    "schema_version": "1.0",
-    "id": "GOV_BANDITS_KAI_R",
-    "display_name": "Add Bandits Extended+",
-    "short_description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that",
-    "description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that patrol the wastelands looking for things to kill, each with a custom AI.",
-    "author": [
-      "GovTD/Karl_Keimov, Jolmar7"
-    ],
-    "license": "CC-BY-SA-4.0",
-    "homepage": "https://github.com/ChrisLR/AgentsExpanded-BN",
-    "version": "2026.12.21-c5ba531",
-    "dependencies": {
-      "bn": ">=0.9.1"
-    },
-    "source": {
-      "type": "github_archive",
-      "url": "https://github.com/ChrisLR/AgentsExpanded-BN/archive/refs/heads/main.zip",
-      "commit_sha": "c5ba531387bcc23433fbe117099c7c0734fbdad3"
-    },
-    "categories": [
-      "creatures",
-      "content",
-      "buildings"
-    ],
-    "autoupdate": {
-      "type": "commit",
-      "branch": "main"
-    },
-    "last_updated": "2026-12-21T03:33:38.516Z"
   },
   {
     "schema_version": "1.0",
@@ -2306,14 +2306,14 @@
     ],
     "license": "AGPL-3.0-or-later",
     "homepage": "https://github.com/WishDuck/Cataclysm-BN-Mods/tree/master/DuckPerks",
-    "version": "14.0.0",
+    "version": "14.0.1",
     "dependencies": {
       "bn": ">=0.13.0"
     },
     "source": {
       "type": "github_archive",
-      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/14.0.0.zip",
-      "commit_sha": "0ab4b25403606b564a5c217a626fe8339eae2d08",
+      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/14.0.1.zip",
+      "commit_sha": "a545aaa539dd8015c45d5d633b5ecc4039f5b215",
       "extract_path": "DuckPerks"
     },
     "modinfo_url": "https://raw.githubusercontent.com/WishDuck/Cataclysm-BN-Mods/refs/heads/master/DuckPerks/modinfo.json",
@@ -2323,7 +2323,7 @@
       "type": "tag",
       "regex": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
     },
-    "last_updated": "2026-12-20T03:11:08.340Z"
+    "last_updated": "2026-12-24T04:31:06.282Z"
   },
   {
     "schema_version": "1.0",
@@ -2600,14 +2600,14 @@
     ],
     "license": "AGPL-3.0-or-later",
     "homepage": "https://github.com/WishDuck/Cataclysm-BN-Mods/tree/master/FilthyClothing",
-    "version": "14.0.0",
+    "version": "14.0.1",
     "dependencies": {
       "bn": ">=0.13.0"
     },
     "source": {
       "type": "github_archive",
-      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/14.0.0.zip",
-      "commit_sha": "0ab4b25403606b564a5c217a626fe8339eae2d08",
+      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/14.0.1.zip",
+      "commit_sha": "a545aaa539dd8015c45d5d633b5ecc4039f5b215",
       "extract_path": "FilthyClothing"
     },
     "modinfo_url": "https://raw.githubusercontent.com/WishDuck/Cataclysm-BN-Mods/refs/heads/master/FilthyClothing/modinfo.json",
@@ -2617,7 +2617,7 @@
       "type": "tag",
       "regex": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
     },
-    "last_updated": "2026-12-20T03:11:09.713Z"
+    "last_updated": "2026-12-24T04:31:18.865Z"
   },
   {
     "schema_version": "1.0",
@@ -3488,7 +3488,7 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-Augmented-Arsenal",
-    "version": "2026.12.23-044e84d",
+    "version": "2026.12.24-91c07aa",
     "dependencies": {
       "bn": ">=0.9.1",
       "aftershock": "*",
@@ -3497,7 +3497,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-Augmented-Arsenal/archive/refs/heads/main.zip",
-      "commit_sha": "044e84dc5135da5179bd248cd50905422ee65f79"
+      "commit_sha": "91c07aab00430bed367e54fe00e3340970962871"
     },
     "categories": [
       "content"
@@ -3508,7 +3508,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-23T04:23:43.998Z"
+    "last_updated": "2026-12-24T04:31:19.502Z"
   },
   {
     "schema_version": "1.0",
@@ -3554,14 +3554,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-soda-mod",
-    "version": "2026.11.14-12287bd",
+    "version": "2026.12.24-0f595e4",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-soda-mod/archive/refs/heads/main.zip",
-      "commit_sha": "12287bd24db1ca6f0f9376b05da61c85e2f719e4"
+      "commit_sha": "0f595e4b25f037f2be98582b55075dd68a3aa2ac"
     },
     "categories": [
       "items"
@@ -3572,7 +3572,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-11-14T04:29:42.275Z"
+    "last_updated": "2026-12-24T04:31:11.691Z"
   },
   {
     "schema_version": "1.0",
