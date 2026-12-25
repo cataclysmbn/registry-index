@@ -7,7 +7,7 @@ author:
   - thelonestander
 license: ALL-RIGHTS-RESERVED
 homepage: "https://github.com/thelonestander/Lones-Used-Cars"
-version: 2026.11.14-b1856ef
+version: 2026.12.25-40be1db
 previous_releases:
   - version: 0.0.0
     source:
@@ -142,13 +142,20 @@ previous_releases:
         https://github.com/thelonestander/Lones-Used-Cars/archive/refs/heads/main.zip
       commit_sha: dad24cb0ca396bd47fef845a7ca9ff6d7b883a3b
     released_at: "2026-11-11T04:08:36.960Z"
+  - version: 2026.11.14-b1856ef
+    source:
+      type: github_archive
+      url: >-
+        https://github.com/thelonestander/Lones-Used-Cars/archive/refs/heads/main.zip
+      commit_sha: b1856ef7c45b9f524bc104123dffc9fabe976adc
+    released_at: "2026-11-14T04:29:41.462Z"
 dependencies:
   bn: ">=0.9.1"
 source:
   type: github_archive
   url: >-
     https://github.com/thelonestander/Lones-Used-Cars/archive/refs/heads/main.zip
-  commit_sha: b1856ef7c45b9f524bc104123dffc9fabe976adc
+  commit_sha: 40be1db077fcab4d02ae8d0774649eeb0b7c289f
 categories:
   - content
 modinfo_url: >-
@@ -157,4 +164,4 @@ uses_lua: false
 autoupdate:
   type: commit
   branch: main
-last_updated: "2026-11-14T04:29:41.462Z"
+last_updated: "2026-12-25T04:10:21.935Z"

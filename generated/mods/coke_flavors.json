@@ -9,7 +9,7 @@
   ],
   "license": "ALL-RIGHTS-RESERVED",
   "homepage": "https://github.com/thelonestander/Lones-soda-mod",
-  "version": "2026.12.24-0f595e4",
+  "version": "2026.12.25-00f4dd0",
   "previous_releases": [
     {
       "version": "0.0.0",
@@ -154,6 +154,15 @@
         "commit_sha": "12287bd24db1ca6f0f9376b05da61c85e2f719e4"
       },
       "released_at": "2026-11-14T04:29:42.275Z"
+    },
+    {
+      "version": "2026.12.24-0f595e4",
+      "source": {
+        "type": "github_archive",
+        "url": "https://github.com/thelonestander/Lones-soda-mod/archive/refs/heads/main.zip",
+        "commit_sha": "0f595e4b25f037f2be98582b55075dd68a3aa2ac"
+      },
+      "released_at": "2026-12-24T04:31:11.691Z"
     }
   ],
   "dependencies": {
@@ -162,7 +171,7 @@
   "source": {
     "type": "github_archive",
     "url": "https://github.com/thelonestander/Lones-soda-mod/archive/refs/heads/main.zip",
-    "commit_sha": "0f595e4b25f037f2be98582b55075dd68a3aa2ac"
+    "commit_sha": "00f4dd0b5402d34d1d492b8fb17c3b4dff10ec46"
   },
   "categories": [
     "items"
@@ -173,5 +182,5 @@
     "type": "commit",
     "branch": "main"
   },
-  "last_updated": "2026-12-24T04:31:11.691Z"
+  "last_updated": "2026-12-25T04:10:26.963Z"
 }

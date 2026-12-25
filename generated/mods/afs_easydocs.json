@@ -9,7 +9,7 @@
   ],
   "license": "ALL-RIGHTS-RESERVED",
   "homepage": "https://github.com/Relgar/AFS_Easydocs/tree/main/AFS_Easydocs",
-  "version": "2026.6.20-922a8a1",
+  "version": "2026.12.25-fb7a059",
   "previous_releases": [
     {
       "version": "0.0.0",
@@ -140,6 +140,16 @@
         "extract_path": "AFS_Easydocs"
       },
       "released_at": "2026-06-19T03:55:49.471Z"
+    },
+    {
+      "version": "2026.6.20-922a8a1",
+      "source": {
+        "type": "github_archive",
+        "url": "https://github.com/Relgar/AFS_Easydocs/archive/refs/heads/main.zip",
+        "commit_sha": "922a8a19214466d05de7133070892ff3f90e5bc8",
+        "extract_path": "AFS_Easydocs"
+      },
+      "released_at": "2026-06-20T02:48:51.353Z"
     }
   ],
   "dependencies": {
@@ -149,7 +159,7 @@
   "source": {
     "type": "github_archive",
     "url": "https://github.com/Relgar/AFS_Easydocs/archive/refs/heads/main.zip",
-    "commit_sha": "922a8a19214466d05de7133070892ff3f90e5bc8",
+    "commit_sha": "fb7a059cfb7fa1770abfd45ff8e95e5c2ac032c2",
     "extract_path": "AFS_Easydocs"
   },
   "categories": [
@@ -161,5 +171,5 @@
     "type": "commit",
     "branch": "main"
   },
-  "last_updated": "2026-06-20T02:48:51.353Z"
+  "last_updated": "2026-12-25T04:10:22.779Z"
 }

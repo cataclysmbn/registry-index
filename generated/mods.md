@@ -11,7 +11,7 @@ This is an automatically generated list of mods in the registry.
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Adurnsyl's Assorted Arms and Armour](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip) | Adurnsyl                                  | 2026.11.21-c82bd17 | This addon adds more real-world military equipment into the game. Blacklist removed due to Malkeus' Greed.                                                                                               |
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Advanced Gear](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)                       | Shard                                     | 2026.11.21-c82bd17 | Extremely high-end items mod based around nanotech crafting and 3D printing, with basic materials that can be found in labs, mutations to be added later.                                                |
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Advanced Technologies](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)               | Kane,MechMaster2.0                        | 2026.11.21-c82bd17 | Adds advanced craftable vehicle parts, mech parts to craft vehicle mechs, craftable blob cyborgs, some new robots, some new armors, weapons and crafting.                                                |
-| ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Aftershock - Easydocs](https://github.com/Relgar/AFS_Easydocs/archive/refs/heads/main.zip)                                               | Relgar                                    | 2026.6.20-922a8a1  | Makes all Autodocs in Aftershock safe                                                                                                                                                                    |
+| ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Aftershock - Easydocs](https://github.com/Relgar/AFS_Easydocs/archive/refs/heads/main.zip)                                               | Relgar                                    | 2026.12.25-fb7a059 | Makes all Autodocs in Aftershock safe                                                                                                                                                                    |
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Alexs Mutant Power Armor](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)            | Alexandreiah                              | 2026.11.21-c82bd17 | Adds Power Armor usable by all mutations lines, to make mutations a little less suckier                                                                                                                  |
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Alternative Basement Layouts](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)        | RogueYun, Malkeus                         | 2026.11.21-c82bd17 | RogueYun's work on fleshing out basements, in mod form. Adds 3 new flavors of basement.                                                                                                                  |
 | ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)                 | [Amplified @'s Features](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)              | Zetsukaze                                 | 2026.11.21-c82bd17 | Attempt to bring more stuff into appearance traits, including NPC support. PS.: Don't mix cute with default :D                                                                                           |
@@ -385,25 +385,25 @@ fancy needs. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Lones Atomic additions](https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip)
-| Thelonestander | 2026.12.22-e8b7b5f | Adds many new atomic gears to BN! | |
+| Thelonestander | 2026.12.25-e9e0e67 | Adds many new atomic gears to BN! | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Lones Augmented Arsenal](https://github.com/thelonestander/Lones-Augmented-Arsenal/archive/refs/heads/main.zip)
-| Thelonestander | 2026.12.24-91c07aa | Adds many new atomic gears to BN! | |
+| Thelonestander | 2026.12.25-5232c5b | Adds many new atomic gears to BN! | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Lones Cata++ patchmod](https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip)
-| Thelonestander | 2026.12.22-e8b7b5f | Patch mod for acs stealth cloak to be
+| Thelonestander | 2026.12.25-e9e0e67 | Patch mod for acs stealth cloak to be
 used for cata++. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Lones Soda mod](https://github.com/thelonestander/Lones-soda-mod/archive/refs/heads/main.zip)
-| thelonestander | 2026.12.24-0f595e4 | A mod that adds many new flavors of coke
+| thelonestander | 2026.12.25-00f4dd0 | A mod that adds many new flavors of coke
 to find | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Lones used cars](https://github.com/thelonestander/Lones-Used-Cars/archive/refs/heads/main.zip)
-| thelonestander | 2026.11.14-b1856ef | A mod that adds new cars to BN! | |
+| thelonestander | 2026.12.25-40be1db | A mod that adds new cars to BN! | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [MOD to grow tea leaves](https://github.com/Zlorthishen/BrightNights-Structured-Kenan-Modpack/archive/refs/heads/master.zip)

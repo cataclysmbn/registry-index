@@ -243,7 +243,7 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/Relgar/AFS_Easydocs/tree/main/AFS_Easydocs",
-    "version": "2026.6.20-922a8a1",
+    "version": "2026.12.25-fb7a059",
     "dependencies": {
       "bn": ">=0.9.1",
       "aftershock": "*"
@@ -251,7 +251,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/Relgar/AFS_Easydocs/archive/refs/heads/main.zip",
-      "commit_sha": "922a8a19214466d05de7133070892ff3f90e5bc8",
+      "commit_sha": "fb7a059cfb7fa1770abfd45ff8e95e5c2ac032c2",
       "extract_path": "AFS_Easydocs"
     },
     "categories": [
@@ -263,7 +263,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-06-20T02:48:51.353Z"
+    "last_updated": "2026-12-25T04:10:22.779Z"
   },
   {
     "schema_version": "1.0",
@@ -3456,14 +3456,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-atomic-additions/tree/main/Lones Atomic additions",
-    "version": "2026.12.22-e8b7b5f",
+    "version": "2026.12.25-e9e0e67",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip",
-      "commit_sha": "e8b7b5f82cc6a674c1ced4a741a524dbe54a3166",
+      "commit_sha": "e9e0e67ec16fc90c053cb993024d347426b9c944",
       "extract_path": "Lones Atomic additions"
     },
     "categories": [
@@ -3475,7 +3475,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-22T05:07:02.298Z"
+    "last_updated": "2026-12-25T04:10:27.883Z"
   },
   {
     "schema_version": "1.0",
@@ -3488,7 +3488,7 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-Augmented-Arsenal",
-    "version": "2026.12.24-91c07aa",
+    "version": "2026.12.25-5232c5b",
     "dependencies": {
       "bn": ">=0.9.1",
       "aftershock": "*",
@@ -3497,7 +3497,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-Augmented-Arsenal/archive/refs/heads/main.zip",
-      "commit_sha": "91c07aab00430bed367e54fe00e3340970962871"
+      "commit_sha": "5232c5b6ae2c7ea316bf5205da0e5b47bf846bf1"
     },
     "categories": [
       "content"
@@ -3508,7 +3508,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-24T04:31:19.502Z"
+    "last_updated": "2026-12-25T04:10:34.459Z"
   },
   {
     "schema_version": "1.0",
@@ -3521,7 +3521,7 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-atomic-additions/tree/main/Cata++ patch mod",
-    "version": "2026.12.22-e8b7b5f",
+    "version": "2026.12.25-e9e0e67",
     "dependencies": {
       "bn": ">=0.9.1",
       "cata++": "*"
@@ -3529,7 +3529,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip",
-      "commit_sha": "e8b7b5f82cc6a674c1ced4a741a524dbe54a3166",
+      "commit_sha": "e9e0e67ec16fc90c053cb993024d347426b9c944",
       "extract_path": "Cata++ patch mod"
     },
     "categories": [
@@ -3541,7 +3541,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-22T05:07:15.243Z"
+    "last_updated": "2026-12-25T04:10:26.391Z"
   },
   {
     "schema_version": "1.0",
@@ -3554,14 +3554,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-soda-mod",
-    "version": "2026.12.24-0f595e4",
+    "version": "2026.12.25-00f4dd0",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-soda-mod/archive/refs/heads/main.zip",
-      "commit_sha": "0f595e4b25f037f2be98582b55075dd68a3aa2ac"
+      "commit_sha": "00f4dd0b5402d34d1d492b8fb17c3b4dff10ec46"
     },
     "categories": [
       "items"
@@ -3572,7 +3572,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-24T04:31:11.691Z"
+    "last_updated": "2026-12-25T04:10:26.963Z"
   },
   {
     "schema_version": "1.0",
@@ -3585,14 +3585,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-Used-Cars",
-    "version": "2026.11.14-b1856ef",
+    "version": "2026.12.25-40be1db",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-Used-Cars/archive/refs/heads/main.zip",
-      "commit_sha": "b1856ef7c45b9f524bc104123dffc9fabe976adc"
+      "commit_sha": "40be1db077fcab4d02ae8d0774649eeb0b7c289f"
     },
     "categories": [
       "content"
@@ -3603,7 +3603,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-11-14T04:29:41.462Z"
+    "last_updated": "2026-12-25T04:10:21.935Z"
   },
   {
     "schema_version": "1.0",
