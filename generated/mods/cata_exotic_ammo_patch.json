@@ -8,7 +8,7 @@
   ],
   "license": "CC-BY-SA-3.0",
   "homepage": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/tree/master/Patchmods/BN_Cata++_ExoticAmmo_Patch",
-  "version": "2026.12.21-29a585d",
+  "version": "2026.12.27-2ea41aa",
   "previous_releases": [
     {
       "version": "0.0.0",
@@ -519,6 +519,16 @@
         "extract_path": "Patchmods/BN_Cata++_ExoticAmmo_Patch"
       },
       "released_at": "2026-12-06T05:17:42.787Z"
+    },
+    {
+      "version": "2026.12.21-29a585d",
+      "source": {
+        "type": "github_archive",
+        "url": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip",
+        "commit_sha": "29a585d501449a1ba64a89b167bd675de4a8a00d",
+        "extract_path": "Patchmods/BN_Cata++_ExoticAmmo_Patch"
+      },
+      "released_at": "2026-12-21T03:33:21.012Z"
     }
   ],
   "yanked": {
@@ -532,7 +542,7 @@
   "source": {
     "type": "github_archive",
     "url": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip",
-    "commit_sha": "29a585d501449a1ba64a89b167bd675de4a8a00d",
+    "commit_sha": "2ea41aac943fd60e3a7da67a01d6d0883cd2955b",
     "extract_path": "Patchmods/BN_Cata++_ExoticAmmo_Patch"
   },
   "categories": [
@@ -545,5 +555,5 @@
     "branch": "master"
   },
   "parent": "cata",
-  "last_updated": "2026-12-21T03:33:21.012Z"
+  "last_updated": "2026-12-27T03:50:33.564Z"
 }

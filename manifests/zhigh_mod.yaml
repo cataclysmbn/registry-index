@@ -11,14 +11,28 @@ author:
   - Another Marius
 license: CC-BY-SA-4.0
 homepage: "https://github.com/thhoney08/ZombieHighMod/tree/main/Zhigh_mod"
-version: 2026.11.21-dd30843
+version: 2026.12.27-b56dac8
+previous_releases:
+  - version: 0.0.0
+    source:
+      type: github_archive
+      url: "https://github.com/thhoney08/ZombieHighMod/archive/refs/heads/main.zip"
+      commit_sha: bf47b1fa4b426280b3498a42a18cc02ec0ddb0bb
+      extract_path: ZombieHighMod-main/Zhigh_mod
+  - version: 2026.11.21-dd30843
+    source:
+      type: github_archive
+      url: "https://github.com/thhoney08/ZombieHighMod/archive/refs/heads/main.zip"
+      commit_sha: dd308435c862ea231044ab9f9884d35c9c1fc1da
+      extract_path: ZombieHighMod-main/Zhigh_mod
+    released_at: "2026-11-21T02:48:59.317Z"
 dependencies:
   bn: ">=0.9.1"
   exotic_ammo: "*"
 source:
   type: github_archive
   url: "https://github.com/thhoney08/ZombieHighMod/archive/refs/heads/main.zip"
-  commit_sha: dd308435c862ea231044ab9f9884d35c9c1fc1da
+  commit_sha: b56dac82cb7c6110481fc1091c841382b25e793b
   extract_path: ZombieHighMod-main/Zhigh_mod
 tags: []
 icon_url: >-
@@ -29,11 +43,4 @@ uses_lua: false
 autoupdate:
   type: commit
   branch: main
-last_updated: "2026-11-21T02:48:59.317Z"
-previous_releases:
-  - version: 0.0.0
-    source:
-      type: github_archive
-      url: "https://github.com/thhoney08/ZombieHighMod/archive/refs/heads/main.zip"
-      commit_sha: bf47b1fa4b426280b3498a42a18cc02ec0ddb0bb
-      extract_path: ZombieHighMod-main/Zhigh_mod
+last_updated: "2026-12-27T03:50:45.658Z"

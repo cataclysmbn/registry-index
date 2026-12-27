@@ -554,7 +554,7 @@
     ],
     "license": "CC-BY-SA-3.0",
     "homepage": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/tree/master/Patchmods/BN_Arcana_Cata++_Patch",
-    "version": "2026.12.21-29a585d",
+    "version": "2026.12.27-2ea41aa",
     "yanked": {
       "reason": "Replaced by mod_interactions."
     },
@@ -566,7 +566,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip",
-      "commit_sha": "29a585d501449a1ba64a89b167bd675de4a8a00d",
+      "commit_sha": "2ea41aac943fd60e3a7da67a01d6d0883cd2955b",
       "extract_path": "Patchmods/BN_Arcana_Cata++_Patch"
     },
     "categories": [
@@ -579,7 +579,7 @@
       "branch": "master"
     },
     "parent": "arcana",
-    "last_updated": "2026-12-21T03:33:42.519Z"
+    "last_updated": "2026-12-27T03:50:56.743Z"
   },
   {
     "schema_version": "1.0",
@@ -1640,7 +1640,7 @@
     ],
     "license": "CC-BY-SA-3.0",
     "homepage": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/tree/master/Patchmods/BN_Cata++_ExoticAmmo_Patch",
-    "version": "2026.12.21-29a585d",
+    "version": "2026.12.27-2ea41aa",
     "yanked": {
       "reason": "Replaced by mod_interactions."
     },
@@ -1652,7 +1652,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip",
-      "commit_sha": "29a585d501449a1ba64a89b167bd675de4a8a00d",
+      "commit_sha": "2ea41aac943fd60e3a7da67a01d6d0883cd2955b",
       "extract_path": "Patchmods/BN_Cata++_ExoticAmmo_Patch"
     },
     "categories": [
@@ -1665,7 +1665,7 @@
       "branch": "master"
     },
     "parent": "cata",
-    "last_updated": "2026-12-21T03:33:21.012Z"
+    "last_updated": "2026-12-27T03:50:33.564Z"
   },
   {
     "schema_version": "1.0",
@@ -1678,14 +1678,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/tree/master/nocts_cata_mod_BN",
-    "version": "2026.12.21-29a585d",
+    "version": "2026.12.27-2ea41aa",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip",
-      "commit_sha": "29a585d501449a1ba64a89b167bd675de4a8a00d",
+      "commit_sha": "2ea41aac943fd60e3a7da67a01d6d0883cd2955b",
       "extract_path": "nocts_cata_mod_BN"
     },
     "categories": [
@@ -1697,7 +1697,7 @@
       "type": "commit",
       "branch": "master"
     },
-    "last_updated": "2026-12-21T03:33:43.244Z"
+    "last_updated": "2026-12-27T03:50:47.660Z"
   },
   {
     "schema_version": "1.0",
@@ -3488,7 +3488,7 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-Augmented-Arsenal",
-    "version": "2026.12.25-5232c5b",
+    "version": "2026.12.27-69a73e4",
     "dependencies": {
       "bn": ">=0.9.1",
       "aftershock": "*",
@@ -3497,7 +3497,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-Augmented-Arsenal/archive/refs/heads/main.zip",
-      "commit_sha": "5232c5b6ae2c7ea316bf5205da0e5b47bf846bf1"
+      "commit_sha": "69a73e46054f95a9b250b31d6e6546fd5b7bcce3"
     },
     "categories": [
       "content"
@@ -3508,7 +3508,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-25T04:10:34.459Z"
+    "last_updated": "2026-12-27T03:50:47.867Z"
   },
   {
     "schema_version": "1.0",
@@ -9871,7 +9871,7 @@
     ],
     "license": "CC-BY-SA-4.0",
     "homepage": "https://github.com/thhoney08/ZombieHighMod/tree/main/Zhigh_mod",
-    "version": "2026.11.21-dd30843",
+    "version": "2026.12.27-b56dac8",
     "dependencies": {
       "bn": ">=0.9.1",
       "exotic_ammo": "*"
@@ -9879,7 +9879,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thhoney08/ZombieHighMod/archive/refs/heads/main.zip",
-      "commit_sha": "dd308435c862ea231044ab9f9884d35c9c1fc1da",
+      "commit_sha": "b56dac82cb7c6110481fc1091c841382b25e793b",
       "extract_path": "ZombieHighMod-main/Zhigh_mod"
     },
     "tags": [],
@@ -9890,7 +9890,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-11-21T02:48:59.317Z"
+    "last_updated": "2026-12-27T03:50:45.658Z"
   },
   {
     "schema_version": "1.0",
