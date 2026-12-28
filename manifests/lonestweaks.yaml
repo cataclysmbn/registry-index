@@ -7,7 +7,7 @@ author:
   - Thelonestander
 license: ALL-RIGHTS-RESERVED
 homepage: "https://github.com/thelonestander/Lones-Augmented-Arsenal"
-version: 2026.12.27-69a73e4
+version: 2026.12.28-2b782d5
 previous_releases:
   - version: 0.0.0
     source:
@@ -359,6 +359,13 @@ previous_releases:
         https://github.com/thelonestander/Lones-Augmented-Arsenal/archive/refs/heads/main.zip
       commit_sha: 5232c5b6ae2c7ea316bf5205da0e5b47bf846bf1
     released_at: "2026-12-25T04:10:34.459Z"
+  - version: 2026.12.27-69a73e4
+    source:
+      type: github_archive
+      url: >-
+        https://github.com/thelonestander/Lones-Augmented-Arsenal/archive/refs/heads/main.zip
+      commit_sha: 69a73e46054f95a9b250b31d6e6546fd5b7bcce3
+    released_at: "2026-12-27T03:50:47.867Z"
 dependencies:
   bn: ">=0.9.1"
   aftershock: "*"
@@ -367,7 +374,7 @@ source:
   type: github_archive
   url: >-
     https://github.com/thelonestander/Lones-Augmented-Arsenal/archive/refs/heads/main.zip
-  commit_sha: 69a73e46054f95a9b250b31d6e6546fd5b7bcce3
+  commit_sha: 2b782d59b78e5f3e193215fde623a06de79150e0
 categories:
   - content
 modinfo_url: >-
@@ -376,4 +383,4 @@ uses_lua: false
 autoupdate:
   type: commit
   branch: main
-last_updated: "2026-12-27T03:50:47.867Z"
+last_updated: "2026-12-28T04:15:16.619Z"

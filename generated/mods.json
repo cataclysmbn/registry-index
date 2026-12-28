@@ -69,37 +69,6 @@
   },
   {
     "schema_version": "1.0",
-    "id": "GOV_BANDITS_KAI_R",
-    "display_name": "Add Bandits Extended+",
-    "short_description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that",
-    "description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that patrol the wastelands looking for things to kill, each with a custom AI.",
-    "author": [
-      "GovTD/Karl_Keimov, Jolmar7"
-    ],
-    "license": "CC-BY-SA-4.0",
-    "homepage": "https://github.com/ChrisLR/AgentsExpanded-BN",
-    "version": "2026.12.21-c5ba531",
-    "dependencies": {
-      "bn": ">=0.9.1"
-    },
-    "source": {
-      "type": "github_archive",
-      "url": "https://github.com/ChrisLR/AgentsExpanded-BN/archive/refs/heads/main.zip",
-      "commit_sha": "c5ba531387bcc23433fbe117099c7c0734fbdad3"
-    },
-    "categories": [
-      "creatures",
-      "content",
-      "buildings"
-    ],
-    "autoupdate": {
-      "type": "commit",
-      "branch": "main"
-    },
-    "last_updated": "2026-12-21T03:33:38.516Z"
-  },
-  {
-    "schema_version": "1.0",
     "id": "gov_bandits_kai_r",
     "display_name": "Add Bandits Extended+",
     "short_description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that",
@@ -131,6 +100,37 @@
       "branch": "master"
     },
     "last_updated": "2026-11-21T02:49:04.777Z"
+  },
+  {
+    "schema_version": "1.0",
+    "id": "GOV_BANDITS_KAI_R",
+    "display_name": "Add Bandits Extended+",
+    "short_description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that",
+    "description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that patrol the wastelands looking for things to kill, each with a custom AI.",
+    "author": [
+      "GovTD/Karl_Keimov, Jolmar7"
+    ],
+    "license": "CC-BY-SA-4.0",
+    "homepage": "https://github.com/ChrisLR/AgentsExpanded-BN",
+    "version": "2026.12.21-c5ba531",
+    "dependencies": {
+      "bn": ">=0.9.1"
+    },
+    "source": {
+      "type": "github_archive",
+      "url": "https://github.com/ChrisLR/AgentsExpanded-BN/archive/refs/heads/main.zip",
+      "commit_sha": "c5ba531387bcc23433fbe117099c7c0734fbdad3"
+    },
+    "categories": [
+      "creatures",
+      "content",
+      "buildings"
+    ],
+    "autoupdate": {
+      "type": "commit",
+      "branch": "main"
+    },
+    "last_updated": "2026-12-21T03:33:38.516Z"
   },
   {
     "schema_version": "1.0",
@@ -3488,7 +3488,7 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-Augmented-Arsenal",
-    "version": "2026.12.27-69a73e4",
+    "version": "2026.12.28-2b782d5",
     "dependencies": {
       "bn": ">=0.9.1",
       "aftershock": "*",
@@ -3497,7 +3497,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-Augmented-Arsenal/archive/refs/heads/main.zip",
-      "commit_sha": "69a73e46054f95a9b250b31d6e6546fd5b7bcce3"
+      "commit_sha": "2b782d59b78e5f3e193215fde623a06de79150e0"
     },
     "categories": [
       "content"
@@ -3508,7 +3508,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-27T03:50:47.867Z"
+    "last_updated": "2026-12-28T04:15:16.619Z"
   },
   {
     "schema_version": "1.0",
