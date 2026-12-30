@@ -3488,7 +3488,7 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-Augmented-Arsenal",
-    "version": "2026.12.28-2b782d5",
+    "version": "2026.12.30-1dbc918",
     "dependencies": {
       "bn": ">=0.9.1",
       "aftershock": "*",
@@ -3497,7 +3497,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-Augmented-Arsenal/archive/refs/heads/main.zip",
-      "commit_sha": "2b782d59b78e5f3e193215fde623a06de79150e0"
+      "commit_sha": "1dbc9182847cf3db3b02b5163b925fc18387ccc2"
     },
     "categories": [
       "content"
@@ -3508,7 +3508,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-28T04:15:16.619Z"
+    "last_updated": "2026-12-30T04:33:17.707Z"
   },
   {
     "schema_version": "1.0",
