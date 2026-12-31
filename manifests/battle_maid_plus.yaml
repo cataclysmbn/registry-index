@@ -10,7 +10,7 @@ author:
   - RobbieNeko
 license: CC-BY-SA-3.0
 homepage: "https://github.com/RobbieNeko/Battle-Maid-Redux-Plus"
-version: 2026.12.9-c1a7146
+version: 2026.12.31-a216e6e
 previous_releases:
   - version: 0.1.0
     source:
@@ -25,16 +25,23 @@ previous_releases:
         https://github.com/RobbieNeko/Battle-Maid-Redux-Plus/archive/refs/heads/main.zip
       commit_sha: 9c014aca9779d8c3aca5db327659d71ad83ba122
     released_at: "2026-12-08T09:33:26.242Z"
+  - version: 2026.12.9-c1a7146
+    source:
+      type: github_archive
+      url: >-
+        https://github.com/RobbieNeko/Battle-Maid-Redux-Plus/archive/refs/heads/main.zip
+      commit_sha: c1a7146902767c33e39f1feb4aa5cba428b12a88
+    released_at: "2026-12-09T09:00:00.541Z"
 dependencies:
   bn: ">=0.9.1"
 source:
   type: github_archive
   url: >-
     https://github.com/RobbieNeko/Battle-Maid-Redux-Plus/archive/refs/heads/main.zip
-  commit_sha: c1a7146902767c33e39f1feb4aa5cba428b12a88
+  commit_sha: a216e6e66cf18bd5b59be2279f9633bf63332efe
 categories:
   - content
 autoupdate:
   type: commit
   branch: main
-last_updated: "2026-12-09T09:00:00.541Z"
+last_updated: "2026-12-31T04:41:09.141Z"
