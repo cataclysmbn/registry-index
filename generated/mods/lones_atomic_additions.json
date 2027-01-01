@@ -9,7 +9,7 @@
   ],
   "license": "ALL-RIGHTS-RESERVED",
   "homepage": "https://github.com/thelonestander/Lones-atomic-additions/tree/main/Lones Atomic additions",
-  "version": "2026.12.25-e9e0e67",
+  "version": "2027.1.1-e0eb148",
   "previous_releases": [
     {
       "version": "0.0.0",
@@ -240,6 +240,16 @@
         "extract_path": "Lones Atomic additions"
       },
       "released_at": "2026-12-22T05:07:02.298Z"
+    },
+    {
+      "version": "2026.12.25-e9e0e67",
+      "source": {
+        "type": "github_archive",
+        "url": "https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip",
+        "commit_sha": "e9e0e67ec16fc90c053cb993024d347426b9c944",
+        "extract_path": "Lones Atomic additions"
+      },
+      "released_at": "2026-12-25T04:10:27.883Z"
     }
   ],
   "dependencies": {
@@ -248,7 +258,7 @@
   "source": {
     "type": "github_archive",
     "url": "https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip",
-    "commit_sha": "e9e0e67ec16fc90c053cb993024d347426b9c944",
+    "commit_sha": "e0eb148fcdca25065b78b8c6a1b30c5d940a4f2c",
     "extract_path": "Lones Atomic additions"
   },
   "categories": [
@@ -260,5 +270,5 @@
     "type": "commit",
     "branch": "main"
   },
-  "last_updated": "2026-12-25T04:10:27.883Z"
+  "last_updated": "2027-01-01T04:56:08.398Z"
 }

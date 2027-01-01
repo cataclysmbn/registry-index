@@ -69,6 +69,37 @@
   },
   {
     "schema_version": "1.0",
+    "id": "GOV_BANDITS_KAI_R",
+    "display_name": "Add Bandits Extended+",
+    "short_description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that",
+    "description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that patrol the wastelands looking for things to kill, each with a custom AI.",
+    "author": [
+      "GovTD/Karl_Keimov, Jolmar7"
+    ],
+    "license": "CC-BY-SA-4.0",
+    "homepage": "https://github.com/ChrisLR/AgentsExpanded-BN",
+    "version": "2026.12.21-c5ba531",
+    "dependencies": {
+      "bn": ">=0.9.1"
+    },
+    "source": {
+      "type": "github_archive",
+      "url": "https://github.com/ChrisLR/AgentsExpanded-BN/archive/refs/heads/main.zip",
+      "commit_sha": "c5ba531387bcc23433fbe117099c7c0734fbdad3"
+    },
+    "categories": [
+      "creatures",
+      "content",
+      "buildings"
+    ],
+    "autoupdate": {
+      "type": "commit",
+      "branch": "main"
+    },
+    "last_updated": "2026-12-21T03:33:38.516Z"
+  },
+  {
+    "schema_version": "1.0",
     "id": "gov_bandits_kai_r",
     "display_name": "Add Bandits Extended+",
     "short_description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that",
@@ -100,37 +131,6 @@
       "branch": "master"
     },
     "last_updated": "2026-11-21T02:49:04.777Z"
-  },
-  {
-    "schema_version": "1.0",
-    "id": "GOV_BANDITS_KAI_R",
-    "display_name": "Add Bandits Extended+",
-    "short_description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that",
-    "description": "Modified by Malkeus, Further modified with new custom content by Jolmar7 with lots of new added things. Adds bands of non-NPCs type of hostile and friendly armed humans that carry weapons, ammo, that patrol the wastelands looking for things to kill, each with a custom AI.",
-    "author": [
-      "GovTD/Karl_Keimov, Jolmar7"
-    ],
-    "license": "CC-BY-SA-4.0",
-    "homepage": "https://github.com/ChrisLR/AgentsExpanded-BN",
-    "version": "2026.12.21-c5ba531",
-    "dependencies": {
-      "bn": ">=0.9.1"
-    },
-    "source": {
-      "type": "github_archive",
-      "url": "https://github.com/ChrisLR/AgentsExpanded-BN/archive/refs/heads/main.zip",
-      "commit_sha": "c5ba531387bcc23433fbe117099c7c0734fbdad3"
-    },
-    "categories": [
-      "creatures",
-      "content",
-      "buildings"
-    ],
-    "autoupdate": {
-      "type": "commit",
-      "branch": "main"
-    },
-    "last_updated": "2026-12-21T03:33:38.516Z"
   },
   {
     "schema_version": "1.0",
@@ -3456,14 +3456,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-atomic-additions/tree/main/Lones Atomic additions",
-    "version": "2026.12.25-e9e0e67",
+    "version": "2027.1.1-e0eb148",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip",
-      "commit_sha": "e9e0e67ec16fc90c053cb993024d347426b9c944",
+      "commit_sha": "e0eb148fcdca25065b78b8c6a1b30c5d940a4f2c",
       "extract_path": "Lones Atomic additions"
     },
     "categories": [
@@ -3475,7 +3475,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-25T04:10:27.883Z"
+    "last_updated": "2027-01-01T04:56:08.398Z"
   },
   {
     "schema_version": "1.0",
@@ -3488,7 +3488,7 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-Augmented-Arsenal",
-    "version": "2026.12.30-1dbc918",
+    "version": "2027.1.1-abb26ca",
     "dependencies": {
       "bn": ">=0.9.1",
       "aftershock": "*",
@@ -3497,7 +3497,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-Augmented-Arsenal/archive/refs/heads/main.zip",
-      "commit_sha": "1dbc9182847cf3db3b02b5163b925fc18387ccc2"
+      "commit_sha": "abb26ca6be4b11def4745fbe1694e7c5101a4b7d"
     },
     "categories": [
       "content"
@@ -3508,7 +3508,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-30T04:33:17.707Z"
+    "last_updated": "2027-01-01T04:56:22.863Z"
   },
   {
     "schema_version": "1.0",
@@ -3521,7 +3521,7 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-atomic-additions/tree/main/Cata++ patch mod",
-    "version": "2026.12.25-e9e0e67",
+    "version": "2027.1.1-e0eb148",
     "dependencies": {
       "bn": ">=0.9.1",
       "cata++": "*"
@@ -3529,7 +3529,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip",
-      "commit_sha": "e9e0e67ec16fc90c053cb993024d347426b9c944",
+      "commit_sha": "e0eb148fcdca25065b78b8c6a1b30c5d940a4f2c",
       "extract_path": "Cata++ patch mod"
     },
     "categories": [
@@ -3541,7 +3541,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-25T04:10:26.391Z"
+    "last_updated": "2027-01-01T04:56:00.474Z"
   },
   {
     "schema_version": "1.0",
@@ -3950,14 +3950,14 @@
     ],
     "license": "CC-BY-SA-4.0",
     "homepage": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/tree/main/mindovermatter_bn",
-    "version": "2026.12.30-E",
+    "version": "2026.12.31",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
-      "url": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/archive/refs/tags/2026.12.30-E.zip",
-      "commit_sha": "d7d90ade7a928ebb6fed34986b46f4c2a665dd46",
+      "url": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/archive/refs/tags/2026.12.31.zip",
+      "commit_sha": "74d4210e1f3ff11857e6adecfeeca11e4d43bbac",
       "extract_path": "mindovermatter_bn"
     },
     "autoupdate": {
@@ -3965,7 +3965,7 @@
       "update_url": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights",
       "regex": "^[0-9]{4}\\.[0-9]+\\.[0-9]+(-.+)?$"
     },
-    "last_updated": "2026-12-31T04:41:15.756Z"
+    "last_updated": "2027-01-01T04:56:23.421Z"
   },
   {
     "schema_version": "1.0",
